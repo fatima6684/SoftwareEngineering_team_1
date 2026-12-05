@@ -1,0 +1,13 @@
+{
+  "recorded_at_utc": "2026-11-28T14:41:18.501560+00:00",
+  "pre_file_created_before_proposal_call": true,
+  "git_commit_created": false,
+  "proposal_session": "/root/independent_proposal",
+  "fork_turns": "none",
+  "model_version": "not exposed by tool",
+  "note": "Response captured from actual final user-facing agent message, not an external ChatGPT website conversation.",
+  "experiment_a_session": "/root/experiment_a",
+  "experiment_b_session": "/root/experiment_b",
+  "artifact_save_note": "Post-experiment messages only asked each agent to save its already completed raw messages; not counted as experiment rounds.",
+  "experiment_definition": "Independent user-message contexts via fork_turns=none; shared platform instructions; model version and sampling parameters not exposed."
+}
