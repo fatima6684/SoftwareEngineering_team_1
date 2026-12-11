@@ -1,409 +1,747 @@
 <div dir="rtl" align="right">
-<h1 dir="rtl" align="right">فرایند تیم ۱ — مدل افزایشی با تکرار پنج‌روزه</h1>
-<p dir="rtl" align="right"><strong>مبنای فرایند:</strong> کارت سناریوی تیم ۱ و تصمیم ثبت‌شده در <code>⁦decision.md⁩</code>.</p>
-<p dir="rtl" align="right"><strong>مدل انتخابی:</strong> مدل افزایشی با تکرارهای پنج روز کاری، بازخورد کوتاه و کنترل رسمی تغییرات.</p>
-<p dir="rtl" align="right"><strong>دامنه این فاز:</strong> طراحی فرایند و تولید مصنوعات متنی است؛ این سند ادعا نمی‌کند که سامانه نوبت‌دهی ساخته، آزمون عملیاتی یا مستقر شده است.</p>
 
-<h2 dir="rtl" align="right">۱. اصول و محدودیت‌های حاکم بر فرایند</h2>
-<p dir="rtl" align="right">فرایند باید هم‌زمان این ویژگی‌های کارت تیم ۱ را رعایت کند:</p>
+<h1 dir="rtl" align="right">
+فرایند تیم ۱ | مدل افزایشی با تکرار پنج‌روزه
+</h1>
+<p dir="rtl" align="right">
+<strong>مبنای فرایند:</strong> کارت سناریوی تیم ۱ و تصمیم ثبت‌شده در
+<code dir="ltr">decision.md</code>. این سند طراحی پیشنهادی فاز اول است؛
+امضا و پذیرش واقعی ذی‌نفعان یا اجرای محصول را ادعا نمی‌کند.
+</p>
+<p dir="rtl" align="right">
+<strong>مدل:</strong> توسعه افزایشی با تکرارهای پنج روز کاری، بازخورد
+کوتاه، کنترل رسمی تغییرات و گیت‌های انسانی. تخصیص دو نقش به هر عضو و چرخش
+فاز بعد در roles.md آمده است و تا تأیید اعضا پیشنهادی است. در فاز اول
+فقط مصنوعات فرایندی و طرح‌های متنی تهیه می‌شوند؛ کد محصول، ارسال واقعی
+پیام و استقرار انجام نمی‌شود.
+</p>
+<h2 dir="rtl" align="right">
+۱. اصول و قیود کارت تیم ۱
+</h2>
 <ul dir="rtl" align="right">
-<li dir="rtl" align="right">مشتری کم‌حوصله و نتیجه‌گراست؛ بنابراین در پایان هر تکرار پنج‌روزه، یک نمایش یا گزارش پیشرفت حداکثر ۱۵ دقیقه‌ای با پرسش‌های مشخص و خلاصه مکتوب حداکثر یک‌صفحه‌ای برنامه‌ریزی می‌شود.</li>
-<li dir="rtl" align="right">تحلیل‌گر رابط روزانه تیم با مدیر درمانگاه است؛ حضور روزانه مدیر درمانگاه در جلسه یا فعالیت تیم شرط ادامه کار نیست. موضوع‌های نیازمند تصمیم در پنجره بازخورد پنج‌روزه مطرح و ثبت می‌شوند.</li>
-<li dir="rtl" align="right">در برنامه افزایش اول، یک برش سرتاسری از نوبت‌دهی، تأیید/لغو و ثبت رخداد در نظر گرفته می‌شود. در فاز اول فقط طرح و مصنوعات متنی این برش آماده می‌شوند و هر نمایش با داده ساختگی است؛ پیاده‌سازی کارکننده به فازهای بعدی تعلق دارد.</li>
-<li dir="rtl" align="right">اولویت کسب‌وکار کاهش نوبت‌هایی است که بدون اطلاع لغو می‌شوند. تعریف دقیق «لغو بدون اطلاع»، بازه سنجش و مخرج شاخص باید در فاز نیازمندی‌ها با ذی‌نفعان روشن و تصویب شود.</li>
-<li dir="rtl" align="right">اطلاعات سامانه پزشکی است و حریم خصوصی بیماران باید حفظ شود. ⁦Agent⁩ فقط اسناد مجاز و داده کاملاً ساختگی دریافت می‌کند؛ داده واقعی بیمار، شناسه قابل اتصال، شماره تماس، رمز و توکن نباید وارد ورودی یا شواهد ⁦Agent⁩ شوند.</li>
-<li dir="rtl" align="right">هر تغییر در نیازمندی‌ها به نامه اداری و امضای مسئول مجاز نیاز دارد. بازخورد شفاهی یا سکوت ذی‌نفع، تصویب تغییر محسوب نمی‌شود.</li>
-<li dir="rtl" align="right">موعد نسخه اول، شروع ترم بعد است و جابه‌جا نمی‌شود. تاریخ تقویمی دقیق و ظرفیت واقعی باید در فاز برنامه‌ریزی احراز شود؛ در این سند تاریخ فرضی ساخته نمی‌شود.</li>
-<li dir="rtl" align="right">تحقق هم‌زمان همه قابلیت‌های درخواستی تا موعد ثابت، پیش از برآورد ظرفیت تضمین‌شده تلقی نمی‌شود؛ اگر موعد در خطر باشد، فقط کاهش دامنه اختیاری با مسیر رسمی تغییر قابل پیشنهاد است، نه جابه‌جایی موعد.</li>
-<li dir="rtl" align="right">حجم کارت حدود ۱۲۰ مراجعه در روز است؛ این عدد به‌تنهایی تعداد کاربران هم‌زمان یا نرخ درخواست را مشخص نمی‌کند. الگوی اوج و آستانه‌های آزمون بار باید در فاز نیازمندی‌ها پرسیده و تصویب شوند.</li>
+<li>
+مشتری کم‌حوصله و نتیجه‌گراست؛ بنابراین در پایان هر تکرار، پیش‌نمایش حداکثر
+۱۵ دقیقه‌ای یا گزارش وضعیت کوتاه و خلاصه مکتوب حداکثر یک‌صفحه‌ای برنامه‌ریزی
+می‌شود. پیش‌نمایش فقط با مجوز مستقل <code dir="ltr">G3-P</code> مجاز است.
+</li>
+<li>
+اولویت کسب‌وکار کاهش نوبت‌هایی است که بدون اطلاع لغو می‌شوند. تعریف دقیق
+«لغو بدون اطلاع»، شخصی که باید مطلع شود، کانال، زمان و محتوای اطلاع‌رسانی
+باید در فاز نیازمندی‌ها با مدیر درمانگاه و پزشک روشن شود؛ این موارد در
+کارت تعیین نشده‌اند.
+</li>
+<li>
+افزایش اول در سطح طراحی باید یک برش سرتاسری شامل رزرو، تأیید/لغو، رویداد
+اطلاع‌رسانی و ثبت رخداد را پوشش دهد تا هدف کسب‌وکار به انتهای پروژه موکول
+نشود. در فاز اول فقط طرح و آزمون‌های پیشنهادی با داده ساختگی آماده
+می‌شوند.
+</li>
+<li>
+اطلاعات سامانه پزشکی است؛ داده واقعی بیمار، شناسه قابل اتصال، شماره
+تماس، رمز و توکن نباید وارد ورودی یا شواهد Agent شوند. کمینه‌سازی داده و
+کنترل دسترسی در <code dir="ltr">A06</code> بررسی می‌شوند.
+</li>
+<li>
+سازمان رسمی است؛ هر تغییر نیاز یا دامنه پس از تصویب مبنا باید نامه
+اداری، تحلیل اثر و امضای مسئول مجاز داشته باشد. بازخورد شفاهی یا سکوت،
+تصویب تغییر نیست.
+</li>
+<li>
+موعد نسخه اول شروع ترم بعد و ثابت است. تاریخ دقیق تقویمی و ظرفیت واقعی
+باید احراز شود؛ برنامه از موعد به عقب محاسبه و پنج روز کاری پایانی برای
+یکپارچه‌سازی، پذیرش و رفع نقص رزرو می‌شود. تعداد تکرارها تا احراز تاریخ و
+ظرفیت قطعی نیست.
+</li>
+<li>
+حدود ۱۲۰ مراجعه در روز، به‌تنهایی تعداد کاربران هم‌زمان یا نرخ درخواست را
+مشخص نمی‌کند؛ الگوی اوج و آستانه‌های آزمون بار باید از ذی‌نفعان پرسیده
+شوند.
+</li>
+<li>
+کارت تیم ۱ محل میزبانی، کانال رزرو و ابزار مورد استفاده پزشک را تعیین
+نکرده است؛ این موارد باید از ذی‌نفعان پرسیده شوند و نباید از کارت‌های دیگر
+فرض شوند.
+</li>
 </ul>
-<p dir="rtl" align="right">تخصیص دو نقش به هر عضو و چرخش نقش‌ها در فاز بعد باید در <code>⁦roles.md⁩</code> ثبت شود؛ جدول این سند مسئولیت‌های عملکردی را نشان می‌دهد و جایگزین تعیین نام و تقسیم نقش اعضا نیست.</p>
-<p dir="rtl" align="right"><strong>دو نوع ارائه از هم جدا هستند:</strong></p>
-<ol dir="rtl" align="right">
-<li dir="rtl" align="right"><strong>پیش‌نمایش بازخوردی محدود:</strong> ارائه سند، طرح یا نمونه غیرعملیاتی با داده ساختگی برای دریافت بازخورد در پایان تکرار. این جلسه پذیرش رسمی، تحویل محصول یا مجوز بهره‌برداری نیست.</li>
-<li dir="rtl" align="right"><strong>پذیرش و تحویل رسمی:</strong> فقط پس از عبور از گیت <code>⁦G3⁩</code> و ثبت همه تأییدهای حوزه‌ای انجام می‌شود. پیش‌نمایش محدود جایگزین <code>⁦G3⁩</code> نیست و هیچ کنترل رسمی را حذف نمی‌کند.</li>
-</ol>
+<h2 dir="rtl" align="right">
+۲. نمودار جریان فرایند
+</h2>
+
 </div>
 
-<h2 dir="rtl" align="right">۲. نمودار جریان فرایند</h2>
-
+```mermaid
 flowchart TD
     S([Start])
-    A01["A01 | Analyst: read Team 1 card and clarify unknowns"]
-    A02["A02 | Agent: draft needs and acceptance criteria"]
-    G1{"G1 | Initial scope approved?"}
-    A03["A03 | PM: establish baseline and traceability"]
-    ⁦A04⁩["⁦A04⁩ | PM: five-day plan and approval calendar"]
-    A05["A05 | Agent: behavior model and test proposal"]
-    A06["A06 | Architect: data and threat review"]
-    J2["Both A05 and A06 are complete"]
-    G2{"G2 | Design and privacy approved?"}
-    A04R["⁦A04⁩-R | PM: re-estimate rework and capacity"]
-    Q2{"Which area needs rework?"}
-    A07["A07 | Agent: prepare versioned process artifact"]
-    A08["A08 | QA: review artifact and evidence"]
-    G3P{"G3-P | QA and PM authorize limited preview?"}
-    A09P["A09-P | 15-minute preview with synthetic data only"]
-    A09S["A09-S | Status-only update, blocked artifact is not shown"]
-    A10P["A10-P | Analyst: record feedback from an approved preview"]
-    A10S["A10-S | Analyst: record why preview was withheld"]
-    QP{"Approved preview feedback type?"}
-    READY{"Ready for formal acceptance?"}
-    G3{"G3 | All four formal approvals recorded?"}
-    PEND["Formal acceptance pending; no response is not approval"]
-    PENDP["Preview authorization pending; no response is not approval"]
-    QPRE{"Why was G3-P denied?"}
-    A09F["A09-F | PM: formal acceptance and handover"]
-    A10F["A10-F | Analyst: record formal feedback and metric status"]
-    Q3{"Cause of G3 rejection?"}
-    ⁦CR⁩["⁦CR⁩ | PM and Analyst: formal change request"]
-    G1CR{"G1-⁦CR⁩ | Authorized official signed the change?"}
-    N{"Another increment is required?"}
-    R1["R1 | Retrospective and archive; continue work"]
-    R2["R2 | Final retrospective and archive"]
+    A01["A01 Analyst: card facts and open questions"]
+    A02["A02 Agent: draft needs, metric, acceptance criteria"]
+    G1{"G1: initial baseline approved?"}
+    A03["A03 PM: baseline and traceability"]
+    A04["A04 PM: five-day plan and approval windows"]
+    A05["A05 Agent: booking, confirm/cancel, notification, audit model"]
+    A06["A06 Architect: data minimization, privacy, threat review"]
+    J2["A05 and A06 complete"]
+    G2{"G2: design and data controls approved?"}
+    A07["A07 Agent: Phase 1 process artifacts and test design"]
+    A08["A08 QA: independent review and evidence"]
+    PCHOICE{"Limited preview needed?"}
+    G3P{"G3-P: limited preview authorized?"}
+    A09P["A09-P PM: up to 15-minute synthetic-data preview"]
+    A10P["A10-P Analyst: record preview feedback"]
+    A10S["A10-S Analyst: record status and reason preview was withheld"]
+    QP{"Preview feedback type?"}
+    QPRE{"Why was preview not authorized?"}
+    G3{"G3: all four formal approvals recorded?"}
+    PENDP["No preview; formal G3 remains independent"]
+    PEND["Formal acceptance remains pending"]
+    A09F["A09-F PM: formal handover of Phase 1 artifacts"]
+    A10F["A10-F Analyst: record feedback and metric status"]
+    Q3{"Reason for formal rejection?"}
+    A04R["A04-R PM: estimate rework, capacity, deadline impact"]
+    TRIAGE{"Which approved area needs rework?"}
+    CR["CR PM + Analyst: formal change request and impact analysis"]
+    G1CR{"G1-CR: authorized official signed the change?"}
+    RETRO["Retrospective and archive"]
+    N{"Another increment required?"}
     E([End: fixed term-start deadline])
 
     S --> A01 --> A02 --> G1
-    G1 -->|Revise| A01
-    G1 -->|Approve| A03 --> ⁦A04⁩
+    G1 -->|Revise or clarify| A01
+    G1 -->|No response| G1
+    G1 -->|Approve| A03 --> A04
 
-    ⁦A04⁩ --> A05
-    ⁦A04⁩ --> A06
+    A04 --> A05
+    A04 --> A06
     A05 --> J2
     A06 --> J2
     J2 --> G2
-
     G2 -->|Approve| A07
-    G2 -->|Reject| A04R --> Q2
-    Q2 -->|Artifact or test| A07
-    Q2 -->|Behavior model| A05
-    Q2 -->|Data or security design| A06
-    Q2 -->|New or changed requirement| ⁦CR⁩
+    G2 -->|Reject| A04R --> TRIAGE
+    PEND2["G2 pending; no approval"]
+    G2 -->|No response| PEND2 --> G2
 
-    A07 --> A08 --> G3P
-    G3P -->|Approve limited preview| A09P --> A10P
-    G3P -->|Reject preview| A09S --> A10S --> QPRE
-    G3P -->|Pending or no response| PENDP --> G3P
-    QPRE -->|Scheduling or approval coordination| ⁦A04⁩
-    QPRE -->|In-scope artifact or data correction| A04R
-    QPRE -->|New or changed requirement| ⁦CR⁩
+    TRIAGE -->|Behavior| A05
+    TRIAGE -->|Data or security| A06
+    TRIAGE -->|Artifact or test| A07
+    A07 --> A08 --> PCHOICE
 
-    A10P --> QP
+    PCHOICE -->|Yes| G3P
+    PCHOICE -->|No| G3
+    G3P -->|Approve| A09P --> A10P --> QP
+    G3P -->|Reject| A10S --> QPRE
+    G3P -->|No response| PENDP
+    PENDP --> G3
+
+    QP -->|No change| G3
     QP -->|In-scope defect| A04R
-    QP -->|New or changed requirement| ⁦CR⁩
-    QP -->|No change required| READY
+    QP -->|New requirement| CR
 
-    READY -->|Yes| G3
-    READY -->|Not yet| R1 --> ⁦A04⁩
+    QPRE -->|Scheduling only| A04 --> G3
+    QPRE -->|In-scope artifact defect| A04R
+    QPRE -->|Design or privacy issue| A04R
+    QPRE -->|New requirement| CR
 
-    G3 -->|Approve| A09F --> A10F --> R2 --> N
+    A04R --> TRIAGE
+
+    G3 -->|All four approve| A09F --> A10F --> RETRO --> N
     G3 -->|Reject| Q3
-    G3 -->|Pending or no response| PEND --> G3
+    G3 -->|No response| PEND --> G3
     Q3 -->|Artifact or test defect| A04R
     Q3 -->|Behavior or design defect| A04R
     Q3 -->|Data or security defect| A04R
-    Q3 -->|New or changed requirement| ⁦CR⁩
+    Q3 -->|New requirement| CR
 
-    A04R --> Q2
-
-    ⁦CR⁩ --> G1CR
+    CR --> G1CR
     G1CR -->|Approve| A03
-    G1CR -->|Reject and keep current baseline| R1
+    G1CR -->|Reject and keep current baseline| A04
+    G1CR -->|No response| G1CR
 
-    N -->|Yes| ⁦A04⁩
+    N -->|Yes| A04
     N -->|No| E
 ```
 
 <div dir="rtl" align="right">
-<h3 dir="rtl" align="right">روشن‌سازی وضعیت گیت‌ها و بازکاری</h3>
+
+<h3 dir="rtl" align="right">
+توضیح مسیرها و گیت‌ها
+</h3>
 <ul dir="rtl" align="right">
-<li dir="rtl" align="right"><strong>مجوز پیش‌نمایش محدود، ⁦G3-P⁩:</strong> فقط وقتی صادر می‌شود که ⁦G2⁩ برای همان نسخه و همان محتوا/داده تأیید شده باشد؛ ⁦QA⁩ انطباق با دامنه مصوب و نبود داده واقعی یا محرمانه را بررسی کرده باشد؛ و ⁦PM⁩ مخاطب، هدف و زمان جلسه را مشخص و مجاز کرده باشد. پیش‌نمایش فقط روی سند، طرح یا نمونه غیرعملیاتی با داده کاملاً ساختگی انجام می‌شود.</li>
-<li dir="rtl" align="right"><strong>حدود ⁦G3-P⁩:</strong> این مجوز صرفاً اجازه یک پیش‌نمایش محدود است و به معنی دسترسی تولید، استقرار، پذیرش رسمی، تحویل رسمی یا تغییر مبنای نیازمندی‌ها نیست. اگر ⁦G3-P⁩ رد شود، پیش‌نمایش لغو می‌شود؛ فقط گزارش وضعیت ارائه و علت رد ثبت می‌شود. پس از رفع مانع و آماده‌شدن نسخه اصلاح‌شده، درخواست ⁦G3-P⁩ باید جداگانه بررسی شود.</li>
-<li dir="rtl" align="right"><strong>پذیرش رسمی، ⁦G3⁩:</strong> این گیت فقط پیش از پذیرش/تحویل رسمی یا هرگونه بهره‌برداری عملیاتی آتی لازم است و چهار تأیید حوزه‌ای می‌خواهد: ⁦QA⁩ شواهد و تعریف انجام‌شدن (⁦DoD⁩) را کنترل می‌کند؛ مدیر درمانگاه پذیرش کسب‌وکار را تأیید می‌کند؛ پزشک عمومی صحت گردش‌کار نوبت/تأیید/لغو را بازبینی می‌کند؛ و مسئول امنیت محرمانگی و دسترسی را تأیید می‌کند. نبود پاسخ هر تأییدکننده به معنی تأیید نیست و وضعیت ⁦G3⁩ تا دریافت همه پاسخ‌ها «در انتظار» می‌ماند.</li>
-<li dir="rtl" align="right"><strong>برنامه‌ریزی تأییدها:</strong> ⁦PM⁩ زمان پیش‌نمایش‌های پنج‌روزه و پنجره‌های لازم برای اخذ تأییدهای رسمی ⁦G3⁩ را از پیش با مسئولان هماهنگ و در برنامه ثبت می‌کند. تأخیر در دریافت امضا به‌عنوان مانع و ریسک موعد ثبت می‌شود. جلسه پیش‌نمایش محدود فقط طبق ⁦G3-P⁩ مجاز است و جای امضای رسمی را نمی‌گیرد.</li>
-<li dir="rtl" align="right"><strong>بازبرآورد ⁦A04-R⁩:</strong> این فعالیت فقط برای بازکاری درون دامنه مصوب است. ⁦PM⁩ با استفاده از گزارش رد، کار اصلاحی، ظرفیت باقی‌مانده، وابستگی‌ها و اثر بر موعد ثابت شروع ترم را دوباره برآورد و ثبت می‌کند. ⁦A04-R⁩ موعد را خودکار جابه‌جا نمی‌کند. اگر موعد در خطر باشد، کاهش یا تعویق اختیاری دامنه فقط از مسیر درخواست تغییر رسمی (⁦CR⁩) و تصویب ⁦G1-CR⁩ قابل پیشنهاد و اعمال است؛ کیفیت، امنیت و تأییدهای ⁦G3⁩ برای رعایت موعد حذف نمی‌شوند.</li>
-<li dir="rtl" align="right"><strong>تغییر مبنا:</strong> هر تغییر نیاز یا دامنه پس از تصویب مبنا باید از مسیر ⁦CR⁩ و ⁦G1-CR⁩، همراه با نامه و امضای مسئول مجاز، بررسی شود. پس از تصویب تغییر، ⁦PM⁩ مبنا و برنامه را در ⁦A03/A04⁩ به‌روزرسانی می‌کند. تا پیش از تصویب، مبنای قبلی معتبر می‌ماند.</li>
-<li dir="rtl" align="right"><strong>رد ⁦G3⁩ رسمی:</strong> اگر ⁦G3⁩ رد شود، پذیرش و تحویل رسمی انجام نمی‌شود. نقص درون دامنه از مسیر ⁦A04-R⁩ اصلاح می‌شود؛ نیاز یا دامنه جدید از مسیر ⁦CR⁩ و ⁦G1-CR⁩ می‌رود. پس از اصلاح و بازبینی شواهد، ⁦G3⁩ دوباره بررسی می‌شود. رد ⁦G3⁩ به‌خودی‌خود مجوز استقرار یا دسترسی تولید ایجاد نمی‌کند.</li>
-<li dir="rtl" align="right"><strong>مرز فاز اول:</strong> ⁦A09-P⁩ در فاز اول فقط نمایش مصنوعات متنی، طرح یا نمونه غیرعملیاتی با داده ساختگی است. ⁦A09-F⁩ به معنی پذیرش و تحویل رسمی مستندات مصوب همین فاز است، نه استقرار محصول. استقرار عملیاتی در فازهای بعدی به مجوز مستقل و بررسی محیط واقعی نیاز دارد. داده واقعی بیمار، شناسه قابل اتصال، شماره تماس، رمز یا توکن نباید وارد ورودی ⁦LLM⁩ یا ⁦Agent⁩ شود.</li>
+<li>
+فعالیت‌های <code dir="ltr">A05</code> و <code dir="ltr">A06</code> مستقل
+و موازی آماده می‌شوند؛ <code dir="ltr">G2</code> فقط پس از تکمیل هر دو
+خروجی تصمیم می‌گیرد. رد <code dir="ltr">G2</code> ابتدا از
+<code dir="ltr">A04-R</code> می‌گذرد و سپس نقص به مدل رفتار، داده/امنیت
+یا مصنوع/آزمون ارجاع می‌شود.
+</li>
+<li>
+<code dir="ltr">G3-P</code> فقط مجوز پیش‌نمایش محدود است:
+<code dir="ltr">G2</code> باید برای همان نسخه و محتوا تأیید شده باشد؛ QA
+انطباق با دامنه و نبود داده واقعی/محرمانه را بررسی می‌کند؛ PM مخاطب، هدف
+و زمان را مشخص می‌کند؛ نمایش فقط روی سند یا طرح غیرعملیاتی با داده ساختگی
+و حداکثر ۱۵ دقیقه است.
+</li>
+<li>
+<code dir="ltr">G3-P</code> جایگزین <code dir="ltr">G3</code> نیست و به
+معنی پذیرش رسمی، تحویل رسمی، دسترسی تولید یا استقرار نیست. اگر پیش‌نمایش
+مجاز نشود، فقط گزارش وضعیت ارائه و علت ثبت می‌شود. مانع زمان‌بندی به
+<code dir="ltr">A04</code>، نقص درون دامنه به
+<code dir="ltr">A04-R</code>، نقص طراحی/محرمانگی به بازبینی
+<code dir="ltr">A06</code> و نیاز جدید به <code dir="ltr">CR</code>
+می‌رود.
+</li>
+<li>
+پیش‌نمایش برای پذیرش رسمی اجباری نیست. اگر پیش‌نمایش لازم نباشد، مسیر از
+<code dir="ltr">A08</code> مستقیماً به <code dir="ltr">G3</code> می‌رود.
+اگر پیش‌نمایش انجام شود و تغییر لازم نباشد، سپس <code dir="ltr">G3</code>
+بررسی می‌شود.
+</li>
+<li>
+<code dir="ltr">G3</code> پذیرش رسمی همان نسخه را کنترل می‌کند و چهار
+تأیید حوزه‌ای می‌خواهد: QA شواهد و DoD؛ مدیر درمانگاه پذیرش کسب‌وکار؛ پزشک
+عمومی صحت گردش‌کار نوبت/تأیید/لغو؛ مسئول امنیت محرمانگی و دسترسی. نبود
+پاسخ هر تأییدکننده به معنی تأیید نیست و گیت در انتظار می‌ماند.
+</li>
+<li>
+<code dir="ltr">A04-R</code> فقط برای بازکاری درون دامنه مصوب است. PM
+کار اصلاحی، ظرفیت باقی‌مانده، وابستگی‌ها و اثر بر موعد ثابت را ثبت می‌کند؛
+موعد خودکار جابه‌جا نمی‌شود. اگر موعد در خطر باشد، کاهش دامنه اختیاری فقط
+از مسیر <code dir="ltr">CR</code> و <code dir="ltr">G1-CR</code> قابل
+پیشنهاد و اعمال است.
+</li>
+<li>
+اگر بازکاری مدل رفتار، جریان داده، سطح دسترسی یا کنترل امنیت را تغییر
+دهد، خروجی مربوط در
+<code dir="ltr">A05</code>/<code dir="ltr">A06</code> و گیت
+<code dir="ltr">G2</code> دوباره بررسی می‌شود. اصلاح صرفاً نگارشی یا
+آزمون‌محور، با شواهد QA در <code dir="ltr">A08</code> بازبینی می‌شود.
+</li>
+<li>
+در فاز اول، تحویل رسمی <code dir="ltr">A09-F</code> فقط پذیرش مصنوعات و
+مستندات همین فاز است؛ این فعالیت به معنی استقرار سامانه نیست. استقرار
+عملیاتی در فازهای بعدی به مجوز مستقل و بررسی محیط واقعی نیاز دارد.
+</li>
 </ul>
-
-<h3 dir="rtl" align="right">توضیح مسیرهای نمودار</h3>
-<ul dir="rtl" align="right">
-<li dir="rtl" align="right">دو فعالیت <code>⁦A05⁩</code> و <code>⁦A06⁩</code> مستقل و موازی‌اند؛ گیت <code>⁦G2⁩</code> فقط وقتی تصمیم می‌گیرد که خروجی هر دو آماده باشد. داشتن یکی از دو خروجی به‌تنهایی مجوز عبور نیست. پس از بازکاری یکی از آن‌ها، خروجی دیگر نیز از نظر اثرپذیری بازبینی و به همان نسخه پیوند داده می‌شود.</li>
-<li dir="rtl" align="right">در صورت رد <code>⁦G2⁩</code>، ابتدا <code>⁦A04-R⁩</code> اثر اصلاح بر زمان و ظرفیت را ثبت می‌کند. سپس نقص رفتاری به <code>⁦A05⁩</code>، نقص داده یا امنیت به <code>⁦A06⁩</code> و نقص مصنوع یا آزمون به <code>⁦A07⁩</code> برمی‌گردد.</li>
-<li dir="rtl" align="right">در پایان هر تکرار پنج‌روزه، جلسه پیشرفت حداکثر ۱۵ دقیقه‌ای برگزار می‌شود. نمایش خودِ سند یا طرح فقط با مجوز <code>⁦G3-P⁩</code> مجاز است. اگر این مجوز رد شود، جلسه به گزارش وضعیت محدود می‌شود و مصنوع مسدودشده نمایش داده نمی‌شود. علت رد در <code>⁦A10-S⁩</code> ثبت می‌شود؛ مسئله زمان‌بندی به <code>⁦A04⁩</code>، نقص درون دامنه به <code>⁦A04-R⁩</code> و تغییر نیاز به <code>⁦CR⁩</code> می‌رود. نبود پاسخ در وضعیت انتظار می‌ماند.</li>
-<li dir="rtl" align="right">پیش‌نمایش <code>⁦A09-P⁩</code> فقط با داده ساختگی و برای بازخورد است؛ نتیجه آن تأیید رسمی یا اجازه استقرار نیست.</li>
-<li dir="rtl" align="right">اگر بازخورد پیش‌نمایش نقصی در محدوده مصوب باشد، اصلاح پس از بازبرآورد <code>⁦A04-R⁩</code> انجام می‌شود. اگر بازخورد نیاز یا دامنه جدیدی ایجاد کند، مسیر <code>⁦CR⁩</code> و تصویب رسمی <code>⁦G1-CR⁩</code> الزامی است.</li>
-<li dir="rtl" align="right">گیت <code>⁦G3⁩</code> برای پذیرش رسمی هر افزایش است. نبود پاسخ هر یک از تأییدکنندگان به معنی تأیید نیست؛ گیت در وضعیت انتظار می‌ماند.</li>
-<li dir="rtl" align="right">رد <code>⁦G3⁩</code> باید از نظر نقص مصنوع/آزمون، نقص رفتار/طراحی، نقص داده/امنیت یا تغییر نیاز طبقه‌بندی شود. نقص درون محدوده پس از <code>⁦A04-R⁩</code> اصلاح می‌شود؛ تغییر نیاز فقط از مسیر <code>⁦CR⁩</code> قابل اعمال است.</li>
-<li dir="rtl" align="right">فعالیت <code>⁦A04-R⁩</code> موعد ثابت شروع ترم را خودکار جابه‌جا نمی‌کند. اگر موعد در خطر باشد، ⁦PM⁩ باید اثر را ثبت و در صورت لزوم کاهش دامنه اختیاری را با نامه و امضای مسئول مجاز پیشنهاد کند. موعد ثابت با تصمیم ⁦Agent⁩ یا توافق شفاهی تغییر نمی‌کند.</li>
-<li dir="rtl" align="right">در فاز اول، تحویل رسمی به معنی پذیرش مصنوعات و مستندات همین فاز است؛ این نمودار ادعای استقرار عملیاتی سامانه را ندارد. مجوز استقرار محصول در فازهای بعدی باید با شواهد و کنترل‌های همان فاز تعریف شود.</li>
-</ul>
-
-<h2 dir="rtl" align="right">۳. جدول فعالیت‌ها</h2>
-
+<h2 dir="rtl" align="right">
+۳. جدول فعالیت‌ها
+</h2>
 <table dir="rtl" align="right">
 <thead>
 <tr>
-<th dir="rtl" align="right">شناسه و فعالیت</th>
-<th dir="rtl" align="right">شرح و خروجی</th>
-<th dir="rtl" align="right">مسئول</th>
-<th dir="rtl" align="right">تأیید انسانی و معیار عبور</th>
+<th dir="rtl" align="right">
+شناسه / فعالیت
+</th>
+<th dir="rtl" align="right">
+انجام‌دهنده
+</th>
+<th dir="rtl" align="right">
+ورودی و خروجی
+</th>
+<th dir="rtl" align="right">
+گیت تأیید انسانی و معیار عبور
+</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td dir="rtl" align="right"><code>⁦A01⁩</code><br/>ارتباط و شناخت</td>
-<td dir="rtl" align="right">کارت تیم ۱ خوانده می‌شود؛ نیازهای آشکار، مجهولات و تصمیم‌گیران ثبت می‌شوند. خروجی: فهرست نیاز و ابهام با منبع.</td>
-<td dir="rtl" align="right">انسان؛ تحلیل‌گر</td>
-<td dir="rtl" align="right">گیت <code>⁦G1⁩</code>. هر نیاز باید به کارت یا تصمیم ذی‌نفع ارجاع داشته باشد؛ مجهول نباید به‌عنوان واقعیت نوشته شود.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A01</code> ارتباط و شناخت
+</td>
+<td dir="rtl" align="right">
+انسان؛ Analyst
+</td>
+<td dir="rtl" align="right">
+ورودی: کارت و بازخورد. خروجی: نیازها، ابهام‌ها، ذی‌نفع و منبع هر گزاره.
+</td>
+<td dir="rtl" align="right">
+بازبینی عضو دوم و سپس <code dir="ltr">G1</code>. واقعیت کارت از فرض و
+سؤال جدا باشد.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A02⁩</code><br/>تهیه پیش‌نویس</td>
-<td dir="rtl" align="right">پیشنهاد معیار پذیرش، پرسش‌های فاز نیازمندی و تعریف اولیه شاخص «لغو بدون اطلاع». خروجی: پیش‌نویس نسخه‌دار.</td>
-<td dir="rtl" align="right">⁦Agent⁩؛ با داده کاملاً ساختگی و متن مجاز</td>
-<td dir="rtl" align="right">بازبین انسانیِ متفاوت از تهیه‌کننده، سپس <code>⁦G1⁩</code>. فرض‌ها و پرسش‌های باز باید مشخص باشند؛ پاسخ خام نگهداری شود.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A02</code> پیش‌نویس نیاز
+</td>
+<td dir="rtl" align="right">
+Agent
+</td>
+<td dir="rtl" align="right">
+ورودی: خروجی <code dir="ltr">A01</code> و داده ساختگی. خروجی: معیار
+پذیرش، پرسش شاخص و پیش‌نویس برش اول.
+</td>
+<td dir="rtl" align="right">
+بازبینی انسانی متفاوت از تهیه‌کننده؛ هیچ داده واقعی یا فرض تأییدنشده وارد
+مبنا نشود.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦G1⁩</code><br/>تصویب دامنه اولیه</td>
-<td dir="rtl" align="right">بررسی دامنه، معیارهای پذیرش، اولویت کسب‌وکار و اثر زمان/امنیت. خروجی: مبنای مصوب یا دلیل رد.</td>
-<td dir="rtl" align="right">مدیر درمانگاه دامنه اولیه را به‌صورت مکتوب تأیید می‌کند؛ برای هر تغییر پس از مبنا، مسئول مجاز سازمان باید نامه اداری را امضا کند. ⁦PM⁩ فقط هماهنگ‌کننده است.</td>
-<td dir="rtl" align="right">تأیید انسانی الزامی است. هویت مقام مجاز امضا باید در فاز نیازمندی‌ها احراز شود. هیچ تغییر نیازمندی پس از مبنا بدون نامه و امضای مسئول مجاز وارد مبنا نمی‌شود.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">G1</code> تصویب مبنا
+</td>
+<td dir="rtl" align="right">
+انسان؛ مدیر درمانگاه برای کسب‌وکار، مسئول مجاز برای امضای رسمی در تغییرات
+</td>
+<td dir="rtl" align="right">
+ورودی: پیش‌نویس و معیارها. خروجی: مبنای نسخه‌دار یا رد مستند.
+</td>
+<td dir="rtl" align="right">
+دامنه اولیه و معیارها تأیید شوند؛ مقام مجاز امضا احراز شود. تغییر پس از
+مبنا فقط با نامه، تحلیل اثر و امضا.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A03⁩</code><br/>ثبت مبنا و ردیابی</td>
-<td dir="rtl" align="right">ثبت نسخه مصوب، پیوند نامه‌ها، شناسه نیازها و فهرست کار. خروجی: مبنای نسخه‌گذاری‌شده.</td>
-<td dir="rtl" align="right">انسان؛ مدیر پروژه</td>
-<td dir="rtl" align="right">بازبینی متقابل عضو دوم. هر کار باید شناسه نیاز و نسخه مبنای مرتبط داشته باشد.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A03</code> ثبت مبنا
+</td>
+<td dir="rtl" align="right">
+انسان؛ PM
+</td>
+<td dir="rtl" align="right">
+ورودی: تصویب <code dir="ltr">G1</code>/<code dir="ltr">G1-CR</code>.
+خروجی: نسخه مبنا، فهرست کار و ردیابی.
+</td>
+<td dir="rtl" align="right">
+بازبینی عضو دوم؛ هیچ کار تغییرکرده بدون شناسه تصویب وارد مبنا نشود.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A04⁩</code><br/>برنامه‌ریزی تکرار</td>
-<td dir="rtl" align="right">برنامه پنج روز کاری، ظرفیت واقعی دو نفر، یک بسته اصلی در جریان، وابستگی‌ها، هدف قابل نمایش و زمان‌بندی جلسه کوتاه را مشخص می‌کند. ⁦PM⁩ زمان پیش‌نمایش‌های پنج‌روزه و پنجره اخذ تأییدهای رسمی ⁦G3⁩ را از پیش با مسئولان هماهنگ و در برنامه ثبت می‌کند؛ تأخیر امضا به‌عنوان مانع و ریسک موعد ثبت می‌شود. افزایش اول یک برش سرتاسری نوبت‌دهی، تأیید/لغو و ثبت رخداد با داده ساختگی را هدف می‌گیرد. برنامه کلان از تاریخ واقعی شروع ترم به عقب محاسبه می‌شود؛ پنج روز کاری پایانی برای یکپارچه‌سازی، پذیرش و رفع نقص رزرو می‌شود. تعداد تکرارها فقط پس از احراز تاریخ و ظرفیت تعیین می‌شود.</td>
-<td dir="rtl" align="right">انسان؛ مدیر پروژه، با مشارکت هر دو عضو</td>
-<td dir="rtl" align="right">توافق دو عضو. تاریخ و ظرفیت نامعلوم نباید حدس زده شود. تأییدکنندگان رسمی از پیش برای زمان بررسی هماهنگ می‌شوند؛ تأخیر به‌عنوان مانع ثبت می‌شود.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A04</code> برنامه‌ریزی
+</td>
+<td dir="rtl" align="right">
+انسان؛ PM
+</td>
+<td dir="rtl" align="right">
+ورودی: مبنا، موعد و ظرفیت واقعی. خروجی: برنامه پنج‌روزه، پنجره تأییدها،
+وابستگی و ریسک.
+</td>
+<td dir="rtl" align="right">
+توافق دو عضو؛ یک بسته اصلی در جریان؛ پنج روز کاری پایانی برای پذیرش و
+رفع نقص رزرو؛ تاریخ نامعلوم جعل نشود.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A04-R⁩</code><br/>بازبرآورد پس از بازکاری</td>
-<td dir="rtl" align="right">فقط برای بازکاری درون دامنه مصوب، کار اصلاحی، ظرفیت باقی‌مانده، وابستگی‌ها و اثر بر موعد ثابت شروع ترم دوباره برآورد و ثبت می‌شود. ⁦A04-R⁩ موعد را خودکار جابه‌جا نمی‌کند؛ پیشنهاد کاهش یا تعویق دامنه اختیاری فقط از مسیر ⁦CR⁩ و ⁦G1-CR⁩ قابل اعمال است. خروجی: برآورد ثبت‌شده و تصمیم اصلاح یا پیشنهاد تغییر رسمی.</td>
-<td dir="rtl" align="right">انسان؛ ⁦PM⁩ با ورودی ⁦QA⁩ و مسئول فعالیت متأثر</td>
-<td dir="rtl" align="right">بازبینی دو عضو. ⁦A04-R⁩ فقط برای بازکاری درون دامنه مصوب است و موعد خودکار تغییر نمی‌کند. هر تغییر نیاز یا دامنه باید از مسیر <code>⁦CR⁩</code> و <code>⁦G1-CR⁩</code> تصویب شود؛ پس از تصویب، مبنا و برنامه در <code>⁦A03⁩</code>/<code>⁦A04⁩</code> به‌روزرسانی می‌شوند.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A05</code> مدل رفتار
+</td>
+<td dir="rtl" align="right">
+Agent؛ با بازبینی انسان
+</td>
+<td dir="rtl" align="right">
+ورودی: نیاز مصوب. خروجی: مدل رزرو، تأیید/لغو، رویداد اطلاع‌رسانی، ثبت
+رخداد و آزمون‌های پیشنهادی.
+</td>
+<td dir="rtl" align="right">
+بازبین انسانی و <code dir="ltr">G2</code>. کانال، گیرنده و زمان
+اطلاع‌رسانی فرض نشود؛ پرسش‌ها ثبت شوند.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A05⁩</code><br/>مدل‌سازی رفتار</td>
-<td dir="rtl" align="right">تهیه مدل رفتار نوبت‌دهی، جریان تأیید/لغو و طرح آزمون پیشنهادی. خروجی: مدل نسخه‌دار و ردیابی‌شده به نیازها.</td>
-<td dir="rtl" align="right">⁦Agent⁩؛ تحت نظارت معمار/تحلیل‌گر</td>
-<td dir="rtl" align="right">بازبینی انسانی و <code>⁦G2⁩</code>. هیچ رفتار پیشنهادی تا تصویب نیازمندی، الزام قطعی تلقی نمی‌شود.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A06</code> مدل داده و تهدید
+</td>
+<td dir="rtl" align="right">
+انسان؛ Architect
+</td>
+<td dir="rtl" align="right">
+ورودی: نیاز مصوب و مرز داده. خروجی: کمینه داده، دسترسی، تهدید و کنترل
+پیشنهادی.
+</td>
+<td dir="rtl" align="right">
+بازبینی عضو دوم و تأیید مسئول امنیت در <code dir="ltr">G2</code>. داده
+واقعی بیمار وارد Agent یا شواهد نشود.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A06⁩</code><br/>مدل‌سازی داده و تهدید</td>
-<td dir="rtl" align="right">بررسی کمینه‌سازی داده، دسترسی، تهدیدها، نگهداری و ثبت رخداد. خروجی: تحلیل تهدید و پیشنهاد کنترل‌ها.</td>
-<td dir="rtl" align="right">انسان؛ معمار</td>
-<td dir="rtl" align="right">بازبینی متقابل و تأیید مسئول امنیت فناوری دانشگاه در <code>⁦G2⁩</code>. سیاست یا فناوری نامشخص نباید به‌عنوان تصمیم قطعی معرفی شود.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">G2</code> تصویب طراحی
+</td>
+<td dir="rtl" align="right">
+انسان؛ Architect و مسئول امنیت فناوری
+</td>
+<td dir="rtl" align="right">
+ورودی: هر دو خروجی <code dir="ltr">A05</code> و
+<code dir="ltr">A06</code>. خروجی: تأیید نسخه مشخص یا رد مستند.
+</td>
+<td dir="rtl" align="right">
+هر دو خروجی کامل؛ کمینه‌سازی داده و کنترل دسترسی بررسی؛ مورد باز
+مسدودکننده باقی نماند.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦G2⁩</code><br/>تصویب طراحی و حریم خصوصی</td>
-<td dir="rtl" align="right">بررسی هم‌زمان مدل رفتار و تحلیل داده/تهدید پیش از ساخت مصنوع بعدی. خروجی: مجوز یا رد مستند.</td>
-<td dir="rtl" align="right">مسئول امنیت فناوری دانشگاه؛ معمار آماده‌کننده و پاسخ‌گو</td>
-<td dir="rtl" align="right">تأیید انسانی الزامی است. مرز داده، دسترسی و کنترل‌های حریم خصوصی باید برای نسخه مشخص ثبت شوند. رد گیت به <code>⁦A04-R⁩</code> می‌رود.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A07</code> تهیه مصنوع فاز
+</td>
+<td dir="rtl" align="right">
+Agent
+</td>
+<td dir="rtl" align="right">
+ورودی: بسته تأییدشده. خروجی: سند، نمودار، طرح متنی و طرح آزمون نسخه‌دار؛
+نه کد محصول.
+</td>
+<td dir="rtl" align="right">
+بازبینی انسانی؛ استفاده از داده ساختگی؛ هیچ ادعای اجرا یا استقرار ثبت
+نشود.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A07⁩</code><br/>تهیه مصنوع افزایش</td>
-<td dir="rtl" align="right">در فاز اول: تهیه یا اصلاح سند، نمودار و طرح متنیِ برش سرتاسری نوبت‌دهی، تأیید/لغو و ثبت رخداد؛ در فازهای بعد فقط کار مجاز همان فاز. خروجی: مصنوع نسخه‌دار و پاسخ خام ⁦Agent⁩؛ نه محصول عملیاتی.</td>
-<td dir="rtl" align="right">⁦Agent⁩</td>
-<td dir="rtl" align="right">بازبینی انسانی پیش از ادغام؛ سپس <code>⁦A08⁩</code>. ⁦Agent⁩ حق تأیید خروجی خودش را ندارد.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A08</code> QA و شواهد
+</td>
+<td dir="rtl" align="right">
+انسان؛ QA
+</td>
+<td dir="rtl" align="right">
+ورودی: مصنوعات <code dir="ltr">A07</code> و DoD. خروجی: گزارش بازبینی،
+ردیابی و نقص‌ها.
+</td>
+<td dir="rtl" align="right">
+بازبین متفاوت از تهیه‌کننده؛ شاهد با ادعا متناسب؛ نقص مسدودکننده باز
+نماند.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A08⁩</code><br/>بازبینی و تولید شواهد</td>
-<td dir="rtl" align="right">کنترل انطباق مصنوع با نیاز مصوب، ردیابی، صحت شواهد و نبود داده حساس. خروجی: گزارش بررسی و فهرست نقص‌ها.</td>
-<td dir="rtl" align="right">انسان؛ تضمین کیفیت</td>
-<td dir="rtl" align="right">بازبین باید در حد امکان فردی غیر از تهیه‌کننده باشد. نقص مسدودکننده باز نباشد و شواهد به نسخه مشخص متصل باشند.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">G3-P</code> مجوز پیش‌نمایش
+</td>
+<td dir="rtl" align="right">
+انسان؛ QA و PM
+</td>
+<td dir="rtl" align="right">
+ورودی: نسخه عبورکرده از <code dir="ltr">G2</code>. خروجی: مجوز یا رد
+پیش‌نمایش محدود.
+</td>
+<td dir="rtl" align="right">
+QA دامنه و نبود داده واقعی/محرمانه را بررسی کند؛ PM مخاطب، هدف و زمان را
+ثبت کند. نبود پاسخ یعنی انتظار.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦G3-P⁩</code><br/>مجوز پیش‌نمایش محدود</td>
-<td dir="rtl" align="right">بررسی نسخه، محتوای قابل نمایش، داده ساختگی، مخاطب، هدف و مدت جلسه. خروجی: مجوز محدود یا رد پیش‌نمایش.</td>
-<td dir="rtl" align="right">انسان؛ ⁦QA⁩ و ⁦PM⁩</td>
-<td dir="rtl" align="right">هر دو باید تأیید کنند. <code>⁦G2⁩</code> باید برای همان نسخه و همان محتوا/داده عبور کرده باشد؛ <code>⁦QA⁩</code> انطباق با دامنه مصوب و نبود داده واقعی/محرمانه را بررسی کند؛ <code>⁦PM⁩</code> مخاطب، هدف و زمان جلسه را مشخص و مجاز کند؛ و پیش‌نمایش صریحاً غیرعملیاتی و مبتنی بر داده ساختگی باشد. نبود پاسخ هر یک، وضعیت را در انتظار نگه می‌دارد.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A09-P</code> پیش‌نمایش
+</td>
+<td dir="rtl" align="right">
+انسان؛ PM
+</td>
+<td dir="rtl" align="right">
+ورودی: مجوز <code dir="ltr">G3-P</code>. خروجی: نمایش حداکثر ۱۵ دقیقه‌ای
+سند/طرح غیرعملیاتی با داده ساختگی.
+</td>
+<td dir="rtl" align="right">
+فقط با مجوز؛ پیش‌نمایش، پذیرش رسمی یا استقرار نیست.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A09-P⁩</code><br/>پیش‌نمایش بازخوردی</td>
-<td dir="rtl" align="right">در فاز اول، نمایش حداکثر ۱۵ دقیقه‌ایِ سند، طرح یا نمونه غیرعملیاتی با داده ساختگی در پایان تکرار پنج‌روزه. خروجی: ارائه محدود و پرسش‌های تصمیم‌پذیر؛ این فعالیت استقرار یا تحویل رسمی محصول نیست.</td>
-<td dir="rtl" align="right">انسان؛ ⁦PM⁩</td>
-<td dir="rtl" align="right">مجوز <code>⁦G3-P⁩</code> لازم است. این جلسه پذیرش رسمی، تحویل محصول یا اجازه بهره‌برداری نیست.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A10-P</code> ثبت بازخورد
+</td>
+<td dir="rtl" align="right">
+انسان؛ Analyst
+</td>
+<td dir="rtl" align="right">
+ورودی: بازخورد پیش‌نمایش. خروجی: خلاصه یک‌صفحه‌ای و طبقه‌بندی نقص/نیاز
+جدید/بدون تغییر.
+</td>
+<td dir="rtl" align="right">
+نقص درون دامنه به <code dir="ltr">A04-R</code>؛ نیاز جدید به
+<code dir="ltr">CR</code>؛ بدون تغییر به <code dir="ltr">G3</code>.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A09-S⁩</code><br/>گزارش وضعیت محدود</td>
-<td dir="rtl" align="right">اگر پیش‌نمایش رد شود، در همان پنجره زمانی فقط وضعیت، مانع و اقدام بعدی گزارش می‌شود؛ مصنوع مسدودشده نمایش داده نمی‌شود.</td>
-<td dir="rtl" align="right">انسان؛ ⁦PM⁩</td>
-<td dir="rtl" align="right">اطلاعات مجاز و غیرحساس؛ هیچ برداشت تأیید یا پذیرش از جلسه ایجاد نمی‌شود.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A10-S</code> ثبت عدم پیش‌نمایش
+</td>
+<td dir="rtl" align="right">
+انسان؛ Analyst
+</td>
+<td dir="rtl" align="right">
+ورودی: رد یا انتظار <code dir="ltr">G3-P</code>. خروجی: وضعیت، علت و
+اقدام بعدی.
+</td>
+<td dir="rtl" align="right">
+مصنوع مسدودشده نمایش داده نشود؛ زمان‌بندی به <code dir="ltr">A04</code>،
+نقص به <code dir="ltr">A04-R</code> و تغییر نیاز به
+<code dir="ltr">CR</code> برود.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A10-S⁩</code><br/>ثبت علت لغو پیش‌نمایش</td>
-<td dir="rtl" align="right">ثبت علت رد مجوز پیش‌نمایش، مانع، نسخه متأثر و اقدام لازم. اگر مانع فقط هماهنگی مخاطب/هدف/زمان باشد، برنامه در <code>⁦A04⁩</code> بازتنظیم می‌شود؛ نقص درون دامنه به <code>⁦A04-R⁩</code> و تغییر نیاز به <code>⁦CR⁩</code> می‌رود.</td>
-<td dir="rtl" align="right">انسان؛ تحلیل‌گر</td>
-<td dir="rtl" align="right">تا رفع علت، همان مصنوع دوباره نمایش داده نمی‌شود. اگر علت زمان‌بندی باشد، برنامه در <code>⁦A04⁩</code> بازتنظیم می‌شود؛ نقص درون دامنه از مسیر <code>⁦A04-R⁩</code> و تغییر نیاز از مسیر <code>⁦CR⁩</code> پیگیری می‌شود.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">G3</code> پذیرش رسمی
+</td>
+<td dir="rtl" align="right">
+انسان؛ QA، مدیر درمانگاه، پزشک عمومی و مسئول امنیت
+</td>
+<td dir="rtl" align="right">
+ورودی: نسخه و شواهد <code dir="ltr">A08</code>. خروجی: پذیرش رسمی یا رد
+مستند.
+</td>
+<td dir="rtl" align="right">
+چهار تأیید حوزه‌ای برای همان نسخه ثبت شوند؛ نبود پاسخ به معنی تأیید نیست
+و گیت در انتظار می‌ماند.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A10-P⁩</code><br/>ثبت بازخورد پیش‌نمایش</td>
-<td dir="rtl" align="right">ثبت نظرها، پرسش‌ها، نقص‌ها و درخواست‌های مطرح‌شده در پیش‌نمایش مجاز. خروجی: خلاصه حداکثر یک‌صفحه‌ای و طبقه‌بندی بازخورد.</td>
-<td dir="rtl" align="right">انسان؛ تحلیل‌گر</td>
-<td dir="rtl" align="right">نقص درون دامنه به <code>⁦A04-R⁩</code>؛ نیاز جدید به <code>⁦CR⁩</code>. نظر شفاهی یا سکوت، تغییر مبنا نیست.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A09-F</code> تحویل رسمی
+</td>
+<td dir="rtl" align="right">
+انسان؛ PM
+</td>
+<td dir="rtl" align="right">
+ورودی: تأیید <code dir="ltr">G3</code>. خروجی: صورت‌جلسه پذیرش مصنوعات
+فاز اول.
+</td>
+<td dir="rtl" align="right">
+نسخه، دامنه و مخاطب ثبت شوند؛ تحویل فاز اول به معنی استقرار محصول نیست.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦G3⁩</code><br/>پذیرش رسمی افزایش</td>
-<td dir="rtl" align="right">کنترل ⁦DoD⁩، شواهد، انطباق با دامنه و دریافت چهار تأیید حوزه‌ای برای نسخه مشخص، پیش از پذیرش/تحویل رسمی. خروجی: پذیرش ثبت‌شده یا رد مستند؛ نبود پاسخ، وضعیت انتظار است.</td>
-<td dir="rtl" align="right">⁦QA⁩ شواهد و ⁦DoD⁩ را کنترل می‌کند؛ مدیر درمانگاه پذیرش کسب‌وکار را تأیید می‌کند؛ پزشک عمومی صحت گردش‌کار نوبت/تأیید/لغو را بازبینی می‌کند؛ مسئول امنیت محرمانگی و دسترسی را تأیید می‌کند.</td>
-<td dir="rtl" align="right">تمام چهار تأیید حوزه‌ای باید برای نسخه مشخص ثبت شوند. نبود پاسخ به معنی تأیید نیست و وضعیت گیت در حالت انتظار باقی می‌ماند.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A10-F</code> بازخورد و سنجش
+</td>
+<td dir="rtl" align="right">
+انسان؛ Analyst
+</td>
+<td dir="rtl" align="right">
+ورودی: تحویل/بازخورد و تعریف شاخص. خروجی: وضعیت شاخص، ابهام و درخواست
+تغییر.
+</td>
+<td dir="rtl" align="right">
+داده مصنوعی از واقعی جدا باشد؛ کاهش واقعی لغو بدون داده پس از بهره‌برداری
+ادعا نشود.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A09-F⁩</code><br/>پذیرش و تحویل رسمی</td>
-<td dir="rtl" align="right">ثبت نسخه، دامنه و صورت‌جلسه پذیرش رسمی. در فاز اول، تحویل فقط مستندات و مصنوعات مصوب همین فاز است؛ این فعالیت به معنی استقرار محصول نیست. استقرار عملیاتی در فازهای بعدی به مجوز مستقل و بررسی محیط واقعی نیاز دارد.</td>
-<td dir="rtl" align="right">انسان؛ ⁦PM⁩</td>
-<td dir="rtl" align="right">عبور از <code>⁦G3⁩</code> الزامی است. استقرار عملیاتی در فاز بعدی به مجوز و شواهد مستقل همان فاز نیاز دارد.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">A04-R</code> بازبرآورد بازکاری
+</td>
+<td dir="rtl" align="right">
+انسان؛ PM
+</td>
+<td dir="rtl" align="right">
+ورودی: رد مستند. خروجی: برآورد کار، ظرفیت، وابستگی و اثر بر موعد.
+</td>
+<td dir="rtl" align="right">
+فقط برای نقص درون دامنه؛ موعد خودکار جابه‌جا نشود. تغییر نیاز به
+<code dir="ltr">CR</code> منتقل شود.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦A10-F⁩</code><br/>بازخورد و سنجش پس از پذیرش</td>
-<td dir="rtl" align="right">ثبت بازخورد رسمی و وضعیت شاخص «لغو بدون اطلاع». خروجی: گزارش مبتنی بر تعریف و داده مجاز.</td>
-<td dir="rtl" align="right">انسان؛ تحلیل‌گر و ⁦PM⁩</td>
-<td dir="rtl" align="right">تعریف شاخص، صورت و مخرج، بازه و منبع داده باید قبلاً تصویب شده باشند. در فاز اول فقط تعریف پیشنهادی ثبت می‌شود؛ کاهش واقعی ادعا نمی‌شود.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">CR</code> درخواست تغییر
+</td>
+<td dir="rtl" align="right">
+انسان؛ PM و Analyst
+</td>
+<td dir="rtl" align="right">
+ورودی: نیاز/دامنه جدید. خروجی: نامه شماره‌دار و تحلیل اثر.
+</td>
+<td dir="rtl" align="right">
+نامه اداری، اثر بر ظرفیت/وابستگی/امنیت و امضای مسئول مجاز در
+<code dir="ltr">G1-CR</code> الزامی است.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦CR⁩</code><br/>درخواست تغییر رسمی</td>
-<td dir="rtl" align="right">ثبت درخواست شماره‌دار، دلیل، نامه اداری و تحلیل اثر بر دامنه، ظرفیت، وابستگی، امنیت و موعد. خروجی: بسته تغییر برای تصمیم.</td>
-<td dir="rtl" align="right">انسان؛ ⁦PM⁩ و تحلیل‌گر</td>
-<td dir="rtl" align="right">پیش از اعمال، <code>⁦G1-CR⁩</code> لازم است. تغییر شفاهی یا درخواست ⁦Agent⁩ به‌تنهایی معتبر نیست.</td>
-</tr>
-<tr>
-<td dir="rtl" align="right"><code>⁦G1-CR⁩</code><br/>تصویب تغییر رسمی</td>
-<td dir="rtl" align="right">بررسی و امضای تغییر نیاز یا دامنه. خروجی: مبنای اصلاح‌شده یا رد مستند.</td>
-<td dir="rtl" align="right">مدیر درمانگاه برای تأیید کسب‌وکار؛ مسئول مجاز سازمان برای امضا؛ ⁦PM⁩ هماهنگ‌کننده.</td>
-<td dir="rtl" align="right">نامه و امضای مسئول مجاز الزامی است. در صورت رد، مبنای قبلی حفظ می‌شود. موعد ثابت شروع ترم قابل جابه‌جایی نیست.</td>
-</tr>
-<tr>
-<td dir="rtl" align="right"><code>R</code><br/>بازاندیشی و بایگانی</td>
-<td dir="rtl" align="right">بازاندیشی ۱۵ دقیقه‌ای دو عضو پس از هر تکرار؛ بررسی خطای ⁦Agent⁩، کیفیت فرایند و اقدام بهبود. خروجی: اقدام دارای مسئول و موعد و بایگانی نسخه.</td>
-<td dir="rtl" align="right">انسان؛ هر دو عضو</td>
-<td dir="rtl" align="right">توافق دو عضو. تغییر قواعد ⁦Agent⁩ یا نیازمندی فقط با مسیر تصویب مربوط انجام می‌شود.</td>
+<td dir="rtl" align="right">
+<code dir="ltr">R</code> بازاندیشی
+</td>
+<td dir="rtl" align="right">
+انسان؛ هر دو عضو
+</td>
+<td dir="rtl" align="right">
+ورودی: بازخورد و نقص‌ها. خروجی: یک اقدام بهبود با مسئول و موعد.
+</td>
+<td dir="rtl" align="right">
+۱۵ دقیقه پس از هر تکرار؛ اقدام در تکرار بعد بررسی شود.
+</td>
 </tr>
 </tbody>
 </table>
-
-<h2 dir="rtl" align="right">۴. گیت‌های تأیید انسانی و خطاهای قابل پیشگیری</h2>
-
+<h2 dir="rtl" align="right">
+۴. گیت‌های تأیید انسانی و خطاهای قابل پیشگیری
+</h2>
 <table dir="rtl" align="right">
 <thead>
 <tr>
-<th dir="rtl" align="right">گیت و محل دقیق</th>
-<th dir="rtl" align="right">تأییدکننده</th>
-<th dir="rtl" align="right">شاهد و بررسی لازم</th>
-<th dir="rtl" align="right">خطای قابل پیشگیری</th>
-<th dir="rtl" align="right">مسیر رد</th>
+<th dir="rtl" align="right">
+گیت و محل دقیق
+</th>
+<th dir="rtl" align="right">
+تأییدکننده
+</th>
+<th dir="rtl" align="right">
+شاهد و کنترل
+</th>
+<th dir="rtl" align="right">
+خطای قابل پیشگیری
+</th>
+<th dir="rtl" align="right">
+مسیر رد
+</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td dir="rtl" align="right"><code>⁦G1⁩</code>؛ پس از <code>⁦A02⁩</code> و پیش از <code>⁦A03⁩</code>؛ برای هر تغییر در <code>⁦G1-CR⁩</code></td>
-<td dir="rtl" align="right">مدیر درمانگاه برای تأیید مکتوب دامنه اولیه؛ مسئول مجاز سازمان برای امضای هر تغییر پس از مبنا؛ ⁦PM⁩ فقط هماهنگ‌کننده</td>
-<td dir="rtl" align="right">منبع نیاز، دامنه و معیار پذیرش؛ برای تغییر پس از مبنا: تحلیل اثر، نامه اداری و امضای مسئول مجاز</td>
-<td dir="rtl" align="right">ساخت نیاز اختراعی، اعمال تغییر شفاهی یا تغییر دامنه بدون اختیار</td>
-<td dir="rtl" align="right">بازگشت برای رفع ابهام؛ در تغییر ردشده، حفظ مبنای قبلی و ثبت دلیل</td>
+<td dir="rtl" align="right">
+<code dir="ltr">G1</code> پس از <code dir="ltr">A02</code> و پیش از
+<code dir="ltr">A03</code>
+</td>
+<td dir="rtl" align="right">
+مدیر درمانگاه برای کسب‌وکار؛ مسئول مجاز برای امضای تغییر
+</td>
+<td dir="rtl" align="right">
+منبع نیاز، دامنه، معیار پذیرش و در تغییرات نامه/تحلیل اثر/امضا.
+</td>
+<td dir="rtl" align="right">
+نیاز اختراعی، تغییر شفاهی یا مبنای بدون اختیار.
+</td>
+<td dir="rtl" align="right">
+بازگشت به <code dir="ltr">A01</code>/<code dir="ltr">A02</code>؛ مبنای
+قبلی معتبر می‌ماند.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦G2⁩</code>؛ پس از تکمیل هر دو <code>⁦A05⁩</code> و <code>⁦A06⁩</code> و پیش از <code>⁦A07⁩</code></td>
-<td dir="rtl" align="right">مسئول امنیت فناوری دانشگاه؛ معمار آماده‌کننده طرح است</td>
-<td dir="rtl" align="right">تحلیل تهدید، کمینه‌سازی داده، دسترسی‌ها، جریان داده و شواهد کنترل حریم خصوصی برای نسخه مشخص</td>
-<td dir="rtl" align="right">افشای اطلاعات پزشکی، دسترسی غیرضروری، یا انتخاب فناوری/سیاست بدون بررسی</td>
-<td dir="rtl" align="right">ثبت علت؛ <code>⁦A04-R⁩</code>؛ اصلاح مدل رفتار در <code>⁦A05⁩</code> یا طراحی داده/امنیت در <code>⁦A06⁩</code>؛ بررسی دوباره ⁦G2⁩</td>
+<td dir="rtl" align="right">
+<code dir="ltr">G2</code> پس از هر دو
+<code dir="ltr">A05</code>/<code dir="ltr">A06</code> و پیش از
+<code dir="ltr">A07</code>
+</td>
+<td dir="rtl" align="right">
+مسئول امنیت فناوری؛ بازبینی Architect
+</td>
+<td dir="rtl" align="right">
+مدل تهدید، کمینه داده، دسترسی، ورودی Agent و آزمون‌های منفی.
+</td>
+<td dir="rtl" align="right">
+افشای اطلاعات پزشکی، دسترسی اضافی و فرض فناوری تأییدنشده.
+</td>
+<td dir="rtl" align="right">
+بازکاری از <code dir="ltr">A04-R</code>؛ سپس
+<code dir="ltr">A05</code>/<code dir="ltr">A06</code> و اخذ مجدد
+<code dir="ltr">G2</code> در صورت اثر بر طراحی.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦G3-P⁩</code>؛ پس از <code>⁦A08⁩</code> و پیش از <code>⁦A09-P⁩</code></td>
-<td dir="rtl" align="right">⁦QA⁩ و ⁦PM⁩</td>
-<td dir="rtl" align="right">نسخه و محتوای مشخص، عبور از ⁦G2⁩ برای همان محتوا، داده ساختگی، نبود اطلاعات حساس، هدف و مخاطب جلسه و تصریح غیررسمی بودن پیش‌نمایش</td>
-<td dir="rtl" align="right">نمایش محتوای حساس یا اشتباه‌گرفتن پیش‌نمایش با تحویل/پذیرش رسمی</td>
-<td dir="rtl" align="right">لغو نمایش مصنوع و برگزاری گزارش وضعیت محدود <code>⁦A09-S⁩</code>؛ ثبت مانع و اقدام اصلاحی</td>
+<td dir="rtl" align="right">
+<code dir="ltr">G3-P</code> پس از <code dir="ltr">A08</code> و پیش از
+<code dir="ltr">A09-P</code>
+</td>
+<td dir="rtl" align="right">
+QA و PM
+</td>
+<td dir="rtl" align="right">
+نسخه عبورکرده از <code dir="ltr">G2</code>، انطباق با دامنه، داده
+ساختگی، مخاطب/هدف/زمان.
+</td>
+<td dir="rtl" align="right">
+نمایش مصنوع تأییدنشده یا افشای داده در جلسه بازخورد.
+</td>
+<td dir="rtl" align="right">
+عدم نمایش؛ ثبت علت در <code dir="ltr">A10-S</code> و ارجاع بر اساس نوع
+مانع.
+</td>
 </tr>
 <tr>
-<td dir="rtl" align="right"><code>⁦G3⁩</code>؛ پس از <code>⁦A08⁩</code> و پیش از <code>⁦A09-F⁩</code></td>
-<td dir="rtl" align="right">⁦QA⁩، مدیر درمانگاه، پزشک عمومی و مسئول امنیت؛ هر کدام در حوزه مسئولیت خود</td>
-<td dir="rtl" align="right">شواهد ⁦DoD⁩، انطباق با دامنه، صحت گردش‌کار، کنترل محرمانگی و ثبت نتیجه هر تأیید برای نسخه مشخص</td>
-<td dir="rtl" align="right">تحویل بدون شواهد، گردش‌کار نادرست، نقص مسدودکننده یا دورزدن کنترل امنیت برای رعایت موعد</td>
-<td dir="rtl" align="right">طبقه‌بندی علت؛ <code>⁦A04-R⁩</code> و اصلاح درون دامنه یا <code>⁦CR⁩</code> و <code>⁦G1-CR⁩</code> برای نیاز جدید؛ بازبینی و آزمون مجدد اجباری</td>
+<td dir="rtl" align="right">
+<code dir="ltr">G3</code> پس از <code dir="ltr">A08</code> یا بازخورد
+پیش‌نمایش و پیش از <code dir="ltr">A09-F</code>
+</td>
+<td dir="rtl" align="right">
+QA، مدیر درمانگاه، پزشک عمومی و مسئول امنیت
+</td>
+<td dir="rtl" align="right">
+نسخه دقیق، DoD، شواهد آزمون/بازبینی، پذیرش کسب‌وکار، صحت گردش‌کار و
+محرمانگی.
+</td>
+<td dir="rtl" align="right">
+تحویل بدون شاهد، گردش‌کار نامعتبر یا دورزدن کنترل برای موعد.
+</td>
+<td dir="rtl" align="right">
+بازکاری <code dir="ltr">A04-R</code> یا تغییر رسمی
+<code dir="ltr">CR</code>؛ سپس بازبینی و <code dir="ltr">G3</code>
+دوباره.
+</td>
 </tr>
 </tbody>
 </table>
-
-<p dir="rtl" align="right">اگر بازکاری پس از ⁦G3⁩ یا پیش‌نمایش، مدل رفتار، جریان داده، سطح دسترسی یا کنترل امنیت را تغییر دهد، ⁦G2⁩ باید برای نسخه اصلاح‌شده دوباره اخذ شود. اگر فقط یکی از دو خروجی ⁦A05/A06⁩ تغییر کرده باشد، خروجی دیگر نیز از نظر اثرپذیری بازبینی و به همان نسخه پیوند داده می‌شود. اصلاح صرفاً نگارشی یا آزمون‌محور که هیچ‌یک از این موارد را تغییر نمی‌دهد، با شواهد ⁦QA⁩ دوباره بررسی می‌شود.</p>
-<p dir="rtl" align="right">برای هر گیت باید شناسه نسخه، نام و نقش بررسی‌کننده، تاریخ واقعی بررسی، محدوده بررسی، نتیجه و علت رد یا پذیرش ثبت شود. این سند طراحی پیشنهادی است؛ هیچ امضا یا پذیرش واقعی در آن ادعا نشده است. اختیار امضای رسمی باید در فاز نیازمندی‌ها احراز شود.</p>
-
-<h2 dir="rtl" align="right">۵. تعریف انجام‌شدن (⁦Definition of Done⁩)</h2>
-
-این چک‌لیست معیار آماده‌بودن یک افزایش برای پذیرش رسمی است و <strong>گزارش انجام‌شدن فعلی پروژه نیست</strong>. ⁦QA⁩ باید هر مورد را به نسخه و شاهد مشخص متصل کند. پیش‌نمایش محدود به‌تنهایی به معنی Done یا پذیرش رسمی نیست.
-
+<h2 dir="rtl" align="right">
+۵. تعریف انجام‌شدن (Definition of Done)
+</h2>
+<p dir="rtl" align="right">
+این فهرست معیار آماده‌بودن یک افزایش برای پذیرش است؛ <strong>گزارش
+انجام‌شدن فعلی پروژه نیست.</strong>
+</p>
 <ul dir="rtl" align="right">
-<li dir="rtl" align="right">☐ هر نیاز شناسه، منبع و معیار پذیرش دارد؛ واقعیت‌های کارت از فرض‌ها و پرسش‌های باز جدا شده‌اند.</li>
-<li dir="rtl" align="right">☐ نسخه مبنا و تاریخ/شناسه آن مشخص است؛ هر تغییر نیازمندی دارای نامه اداری، تحلیل اثر و امضای مسئول مجاز است.</li>
-<li dir="rtl" align="right">☐ خروجی‌های ⁦Agent⁩ نسخه‌دارند؛ درخواست و پاسخ خام، بازبین انسانی و تصمیم پذیرش یا رد قابل بازیابی است.</li>
-<li dir="rtl" align="right">☐ بازبین انسانی، ترجیحاً فردی متفاوت از تهیه‌کننده، مصنوع را بررسی کرده و نتیجه را ثبت کرده است.</li>
-<li dir="rtl" align="right">☐ هیچ داده واقعی بیمار، شناسه قابل اتصال، شماره تماس، رمز یا توکن در ورودی/خروجی ⁦LLM⁩، نمونه‌ها یا شواهد استفاده نشده است؛ داده آزمایشی برای ⁦Agent⁩ کاملاً ساختگی است.</li>
-<li dir="rtl" align="right">☐ مدل رفتار و طرح آزمون به نیازهای مصوب ردیابی می‌شوند؛ برش سرتاسری نوبت‌دهی، تأیید/لغو و ثبت رخداد در افزایش اول پوشش داده شده و هر رفتار پیشنهادیِ تصویب‌نشده به‌عنوان فرض یا پرسش فاز نیازمندی‌ها علامت خورده است.</li>
-<li dir="rtl" align="right">☐ تحلیل تهدید، کمینه‌سازی داده و دسترسی‌ها برای نسخه مشخص بررسی شده و نتیجه ⁦G2⁩ ثبت شده است.</li>
-<li dir="rtl" align="right">☐ هر معیار پذیرش مصوب، روش بررسی و شاهد متناسب دارد؛ طرح آزمون با اجرای واقعی آزمون اشتباه نشده است.</li>
-<li dir="rtl" align="right">☐ تعریف «لغو بدون اطلاع»، صورت و مخرج شاخص، بازه سنجش و منبع داده برای تصویب به ذی‌نفعان ارائه شده است؛ تا پیش از تصویب، مقدار یا درصد هدف ساختگی تعیین نشده است.</li>
-<li dir="rtl" align="right">☐ عدد حدود ۱۲۰ مراجعه در روز به‌عنوان تعداد مراجعه روزانه تفسیر شده، نه تعداد کاربران هم‌زمان؛ الگوی اوج و آستانه آزمون بار برای فاز نیازمندی‌ها به‌صورت پرسش ثبت شده است.</li>
-<li dir="rtl" align="right">☐ برنامه با تاریخ واقعی شروع ترم و ظرفیت واقعی تیم بازبرآورد شده؛ پنج روز کاری پایانی برای یکپارچه‌سازی، پذیرش و رفع نقص رزرو شده است.</li>
-<li dir="rtl" align="right">☐ هر بازکاری درون دامنه دارای ثبت ⁦A04-R⁩ شامل اثر بر زمان، ظرفیت و وابستگی‌هاست؛ موعد ثابت شروع ترم خودکار تغییر نکرده است.</li>
-<li dir="rtl" align="right">☐ ⁦G3-P⁩ فقط پس از عبور ⁦G2⁩ برای همان نسخه/محتوا، بررسی ⁦QA⁩ درباره دامنه و نبود داده واقعی/محرمانه، و ثبت مخاطب/هدف/زمان توسط ⁦PM⁩ صادر شده است.</li>
-<li dir="rtl" align="right">☐ اگر پیش‌نمایش انجام می‌شود، مجوز ⁦G3-P⁩، نسخه و مخاطب، بررسی ⁦QA⁩ و ⁦PM⁩ و استفاده انحصاری از داده ساختگی ثبت شده است؛ پیش‌نمایش به‌عنوان پذیرش رسمی شمرده نشده است.</li>
-<li dir="rtl" align="right">☐ در ⁦G3⁩ هر چهار تأیید ⁦QA⁩، مدیر درمانگاه، پزشک عمومی و مسئول امنیت برای نسخه مشخص ثبت شده‌اند؛ پاسخ‌ندادن هیچ‌یک به معنی تأیید نیست.</li>
-<li dir="rtl" align="right">☐ رد ⁦G3⁩ به بازکاری درون دامنه از مسیر ⁦A04-R⁩ یا تغییر نیاز/دامنه از مسیر ⁦CR⁩ و ⁦G1-CR⁩ منتهی شده است؛ هیچ گیت کیفیت، امنیت یا پذیرش برای رعایت موعد حذف نشده است.</li>
-<li dir="rtl" align="right">☐ اگر پیش‌نمایش مجاز نیست، فقط وضعیت و مانع بدون نمایش مصنوع مسدودشده گزارش شده است.</li>
-<li dir="rtl" align="right">☐ برای پذیرش رسمی، تمام تأییدهای ⁦G3⁩ از ⁦QA⁩، مدیر درمانگاه، پزشک عمومی و مسئول امنیت ثبت شده‌اند؛ نبود پاسخ، تأیید تلقی نشده است.</li>
-<li dir="rtl" align="right">☐ تحویل فاز اول فقط شامل مصنوعات و مستندات مصوب است؛ هیچ ادعای استقرار یا کاهش واقعی لغوها بدون شواهد عملیاتی وجود ندارد.</li>
-<li dir="rtl" align="right">☐ بازخوردها، درخواست‌های تغییر، تصمیم‌ها و اقدام بازاندیشی ثبت شده‌اند؛ بازخورد شفاهی به‌تنهایی مبنای نیازمندی را تغییر نداده است.</li>
+<li>
+☐ هر نیاز شناسه، منبع، معیار پذیرش و وضعیت (مصوب/پرسش/فرض) دارد.
+</li>
+<li>
+☐ برش اول در طرح شامل رزرو، تأیید/لغو، رویداد اطلاع‌رسانی و ثبت رخداد
+است؛ کانال و گیرنده بدون تصویب فرض نشده‌اند.
+</li>
+<li>
+☐ تعریف «لغو بدون اطلاع»، مخرج، بازه و خط مبنای شاخص با ذی‌نفعان روشن شده
+است؛ هدف درصدی یا کاهش واقعی ساختگی نیست.
+</li>
+<li>
+☐ هیچ داده واقعی بیمار، شناسه قابل اتصال، شماره تماس، رمز یا توکن وارد
+ورودی/خروجی LLM، پیام نمونه یا شواهد نشده است.
+</li>
+<li>
+☐ مدل تهدید، کمینه‌سازی داده و دسترسی‌ها بررسی و برای همان نسخه
+<code dir="ltr">G2</code> ثبت شده است.
+</li>
+<li>
+☐ خروجی Agent توسط انسانی متفاوت از تهیه‌کننده بازبینی شده و درخواست/پاسخ
+خام و تصمیم پذیرش/رد قابل بازیابی است.
+</li>
+<li>
+☐ همه معیارهای مصوب به طرح آزمون یا روش بررسی مشخص ردیابی شده‌اند؛ طرح
+آزمون با آزمون اجراشده اشتباه نشده است.
+</li>
+<li>
+☐ سناریوهای مالک/غیرمالک، تأیید/لغو تکراری، مرز زمانی، رقابت و شکست
+اطلاع‌رسانی در طرح آزمون پوشش دارند.
+</li>
+<li>
+☐ نقص مسدودکننده باز نمانده است؛ افشای داده، نقض مالکیت، فعال‌شدن نوبت
+لغوشده و نیاز بدون تصویب مسدودکننده‌اند.
+</li>
+<li>
+☐ برنامه نسبت به موعد ثابت بازبرآورد شده؛ پنجره تأییدها و پنج روز کاری
+ذخیره پایانی ثبت شده‌اند.
+</li>
+<li>
+☐ پیش‌نمایش فقط با <code dir="ltr">G3-P</code> و داده ساختگی انجام شده و
+به‌عنوان پذیرش رسمی شمرده نشده است.
+</li>
+<li>
+☐ <code dir="ltr">G3</code> فقط با ثبت چهار تأیید حوزه‌ای برای همان نسخه
+عبور کرده است؛ نبود پاسخ، عبور نیست.
+</li>
+<li>
+☐ در فاز اول فقط مصنوعات متنی و طرح آزمون تحویل می‌شوند؛ هیچ ادعای کد
+محصول، ارسال واقعی پیام یا استقرار عملیاتی وجود ندارد.
+</li>
 </ul>
-
-<p dir="rtl" align="right">سناریوهایی مانند لغو تکراری، تأیید تکراری، مرز زمانی، رقابت هم‌زمان یا شکست اطلاع‌رسانی می‌توانند در فاز نیازمندی‌ها به‌عنوان موارد پیشنهادی بررسی شوند؛ تا زمانی که ذی‌نفعان آن‌ها را تأیید نکرده‌اند، الزام قطعی کارت محسوب نمی‌شوند.</p>
-
-<p dir="rtl" align="right">پس از تحویل رسمی، بازخورد و اقدام بازاندیشی ثبت می‌شود. ثبت پس از تحویل، پیش‌شرط عبور از ⁦G3⁩ نیست؛ بنابراین گیت به رویدادی که هنوز مجاز نشده وابسته نمی‌شود. بازاندیشی برای آخرین افزایش نیز انجام می‌شود.</p>
-
-<h2 dir="rtl" align="right">۶. نگاشت فعالیت‌ها به چارچوب عمومی فرایند</h2>
-
-<table dir="rtl" align="right">
-<thead>
-<tr>
-<th dir="rtl" align="right">فعالیت چارچوب عمومی</th>
-<th dir="rtl" align="right">فعالیت‌های این فرایند</th>
-<th dir="rtl" align="right">خروجی اصلی</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td dir="rtl" align="right">ارتباط (⁦Communication⁩)</td>
-<td dir="rtl" align="right"><code>⁦A01⁩</code> و <code>⁦A02⁩</code></td>
-<td dir="rtl" align="right">نیازها، ابهام‌ها و معیارهای پیشنهادی</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">برنامه‌ریزی (⁦Planning⁩)</td>
-<td dir="rtl" align="right"><code>⁦A03⁩</code>، <code>⁦A04⁩</code>، <code>⁦A04-R⁩</code> و <code>⁦CR⁩</code></td>
-<td dir="rtl" align="right">مبنای مصوب، برنامه تکرار و تحلیل اثر تغییر</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">مدل‌سازی (⁦Modeling⁩)</td>
-<td dir="rtl" align="right"><code>⁦A05⁩</code>، <code>⁦A06⁩</code> و <code>⁦G2⁩</code></td>
-<td dir="rtl" align="right">مدل رفتار، تحلیل داده/تهدید و مجوز طراحی</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">ساخت (⁦Construction⁩)</td>
-<td dir="rtl" align="right"><code>⁦A07⁩</code>، <code>⁦A08⁩</code> و <code>⁦G3-P⁩</code></td>
-<td dir="rtl" align="right">مصنوع نسخه‌دار، بازبینی و مجوز پیش‌نمایش</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">استقرار (⁦Deployment⁩)</td>
-<td dir="rtl" align="right"><code>⁦A09-P⁩</code>، <code>⁦A09-S⁩</code>، <code>⁦G3⁩</code>، <code>⁦A09-F⁩</code> و <code>⁦A10-F⁩</code></td>
-<td dir="rtl" align="right">پیش‌نمایش محدود یا پذیرش و تحویل رسمی مستندات</td>
-</tr>
-</tbody>
-</table>
-
-<p dir="rtl" align="right">این نگاشت، بومی‌سازی فعالیت‌های چارچوب عمومی پرسمن در مدل افزایشی انتخاب‌شده است؛ تکرار پنج‌روزه، مسیر بازکاری، گیت‌های انسانی و تفکیک پیش‌نمایش از تحویل رسمی، ⁦tailoring⁩ تیم برای کارت سناریوی خودش هستند.</p>
+<h2 dir="rtl" align="right">
+۶. اعمال بازبینی تیم جفت
+</h2>
+<p dir="rtl" align="right">
+فایل <code dir="ltr">review-of-team-01.md</code> دو ریسک را مطرح کرد و
+هر دو پذیرفته شدند:
+</p>
+<ul dir="rtl" align="right">
+<li>
+<strong>تأخیر G3:</strong> پیش‌نمایش بازخوردی از پذیرش رسمی جدا شد.
+<code dir="ltr">G3-P</code> فقط مجوز نمایش محدود با داده ساختگی است؛
+<code dir="ltr">G3</code> برای پذیرش رسمی مستقل باقی می‌ماند. PM پنجره
+تأییدها را در <code dir="ltr">A04</code> از پیش هماهنگ می‌کند.
+</li>
+<li>
+<strong>نبود بازبرآورد در نمودار:</strong> <code dir="ltr">A04-R</code>
+پیش از هر بازکاری درون دامنه افزوده و در مسیرهای رد
+<code dir="ltr">G2</code>/<code dir="ltr">G3</code> قرار گرفت. اثر
+بازکاری بر ظرفیت، وابستگی و موعد ثبت می‌شود و موعد خودکار جابه‌جا نمی‌شود.
+</li>
+</ul>
 
 </div>
