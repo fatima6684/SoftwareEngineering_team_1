@@ -27,9 +27,6 @@
 
 <h2 dir="rtl" align="right">۲. نمودار جریان فرایند</h2>
 
-<p dir="rtl" align="right">برای جلوگیری از به‌هم‌ریختگی ترتیب حروف فارسی در نمایشگر Mermaid، برچسب‌های داخل نمودار انگلیسی و چپ‌به‌راست هستند. شرح فارسی هر شناسه بلافاصله پس از نمودار و در جدول فعالیت‌ها آمده است.</p>
-
-```mermaid
 flowchart TD
     S([Start])
     A01["A01 | Analyst: read Team 1 card and clarify unknowns"]
