@@ -1,10 +1,7 @@
 <div dir="rtl">
 
 # مشخصات نیازمندی‌های سامانهٔ نوبت‌دهی درمانگاه دانشگاه
-
-**تیم ۱ · کارت ۱ · فاز دوم مهندسی نرم‌افزار · پیش‌نویس ۱ دی ۱۴۰۵**
-
-مبنای بررسی، [کارت تیم ۱](supporting/card-01.txt) در صفحهٔ ۶ [کارت‌های سناریو](https://github.com/fatima6684/SoftwareEngineering_team_1/blob/aeab4af6c44c42b8f9a6f95d21a2290163d92fa0/Phase1-main/SE-Scenario-Cards.pdf#page=6) و مصاحبه‌های [مدیر درمانگاه](transcripts/customer.txt)، [پزشک عمومی](transcripts/doctor.txt) و [مسئول امنیت](transcripts/security.txt) است. [جدول ردیابی](traceability.csv) هر داستان را به خط‌های پاسخ ذی‌نفعان و در موارد مرتبط به متن شماره‌دار کارت وصل می‌کند. این سند پیش‌نویس تحلیلی است و تأیید سازمانی ندارد.
+.
 
 ## ۱. مسئله و دامنهٔ نسخهٔ اول
 
